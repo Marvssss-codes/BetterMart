@@ -1,4 +1,5 @@
 import { RotateLoader } from "react-spinners";
+import './Loader.css';
 const Loader = () => {
     return (
         <div className="loader">

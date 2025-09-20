@@ -6,6 +6,7 @@ import { addToCart } from '../../App/features/cart/cartSlice';
 import { products } from '../../utils/products';
 import { toast } from 'react-toastify';
 import { Col } from 'react-bootstrap';
+import {IoMdAdd} from 'react-icons/io';
 
 const ProductCard = ({ title, productItem }) => {
     const dispatch = useDispatch();
@@ -43,7 +44,8 @@ const ProductCard = ({ title, productItem }) => {
                 <div className="price">
                     <h4>${productItem.price}</h4>
                     <button className="add" aria-label='Add' type='submit' onClick={() => handleAdd(productItem)}>
-                        <ion-icon name='add'></ion-icon>
+                        <IoMdAdd />
+                        {/* <ion-icon name='add'></ion-icon> */}
                     </button>
                 </div>
             </div>
