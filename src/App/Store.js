@@ -1,10 +1,8 @@
-import { configureStore } from '@reduxjs/toolkit';
-import cartReducer, { cartMiddleware } from './features/cart/cartSlice'; // adjust path
+import { configureStore } from "@reduxjs/toolkit";
+import cartReducer from "./features/cart/cartSlice";
 
 export const store = configureStore({
   reducer: {
-    cart: cartReducer, // ✅ ensure the key is exactly "cart"
+    cart: cartReducer,
   },
-    middleware: (getDefaultMiddleware) =>
-    getDefaultMiddleware().concat(cartMiddleware),
 });
